@@ -1,10 +1,15 @@
 {
   "name": "mijing-map-verify",
   "version": "1.0.0",
-  "description": "觅境 - 地图核验云插件，供小艺开放平台 Agent 调用，核验氛围关键词对应的真实地点",
-  "main": "api/verify-location.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
   "engines": {
     "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
   },
   "license": "MIT"
 }
